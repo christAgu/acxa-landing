@@ -379,3 +379,19 @@ body.theme-tech {
 
 .row p a { color: var(--accent); font-weight: 600; text-decoration: none; }
 .row p a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- White header ---------- */
+.theme-tech .site-nav {
+  background: rgba(255, 255, 255, 0.86);
+  border-bottom: 1px solid rgba(11, 26, 58, 0.10);
+}
+.theme-tech .nav-link { color: rgba(11, 26, 58, 0.55); }
+.theme-tech .nav-link:hover,
+.theme-tech .nav-link.active { color: #0b1a3a; }
+.theme-tech .nav-toggle span { background: #0b1a3a; }
+@media (max-width: 900px) {
+  .theme-tech .nav-links {
+    background: rgba(255, 255, 255, 0.97);
+    border-bottom: 1px solid rgba(11, 26, 58, 0.12);
+  }
+}
