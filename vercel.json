@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/technologies.html", "destination": "/", "permanent": false }
+  ]
+}
