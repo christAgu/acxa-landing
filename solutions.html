@@ -40,10 +40,15 @@
     </a>
     <nav class="nav-links" id="nav-links" aria-label="Navigation principale">
       <a href="index.html" class="nav-link">Accueil</a>
-      <a href="digital-banking.html" class="nav-link">Digital Banking</a>
-      <a href="solutions.html" class="nav-link active">Paiement</a>
-      <a href="borne-tactile-de-paiement.html" class="nav-link">Bornes</a>
-      <a href="produits.html" class="nav-link">Nos produits</a>
+      <div class="nav-dropdown">
+        <button type="button" class="nav-link nav-drop-toggle active" aria-haspopup="true" aria-expanded="false">Nos services <svg viewBox="0 0 10 6" width="9" height="6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button>
+        <div class="nav-drop-menu">
+          <a href="digital-banking.html" class="nav-drop-link">Digital Banking</a>
+          <a href="solutions.html" class="nav-drop-link active">Paiement</a>
+          <a href="borne-tactile-de-paiement.html" class="nav-drop-link">Bornes de paiement</a>
+          <a href="produits.html" class="nav-drop-link">Nos produits</a>
+        </div>
+      </div>
       <a href="mailto:contact@acxa.io" class="nav-link">Contact</a>
     </nav>
     <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">

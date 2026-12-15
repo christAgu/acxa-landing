@@ -17,10 +17,26 @@ toggle.addEventListener('click', () => {
 });
 
 links.addEventListener('click', (e) => {
-  if (e.target.classList.contains('nav-link')) {
+  if (e.target.closest('a.nav-link')) {
     links.classList.remove('open');
     toggle.setAttribute('aria-expanded', 'false');
   }
+});
+
+// Dropdown « Nos services » : ouverture au clic (tactile)
+document.querySelectorAll('.nav-drop-toggle').forEach((btn) => {
+  btn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const dd = btn.closest('.nav-dropdown');
+    const open = dd.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+  });
+});
+document.addEventListener('click', () => {
+  document.querySelectorAll('.nav-dropdown.open').forEach((dd) => {
+    dd.classList.remove('open');
+    dd.querySelector('.nav-drop-toggle').setAttribute('aria-expanded', 'false');
+  });
 });
 
 // Particle wave (pages with #wave-canvas only)
