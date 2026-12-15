@@ -380,3 +380,32 @@ body.theme-tech {
 .row p a { color: var(--accent); font-weight: 600; text-decoration: none; }
 .row p a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
+
+/* ---------- FAQ (theme-tech) ---------- */
+.t-faq { margin-top: clamp(56px, 7vw, 84px); }
+.t-faq h2 { font-size: clamp(22px, 2.6vw, 30px); }
+.t-faq-list { margin-top: 24px; max-width: 900px; border-top: 1px solid var(--t-line-2); }
+.t-faq-list details { border-bottom: 1px solid var(--t-line-2); }
+.t-faq-list summary {
+  position: relative;
+  padding: 18px 44px 18px 0;
+  cursor: pointer;
+  list-style: none;
+  font-weight: 500;
+  font-size: 15.5px;
+  color: var(--ink);
+}
+.t-faq-list summary::-webkit-details-marker { display: none; }
+.t-faq-list summary::after {
+  content: "+";
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--accent-bright);
+  transition: transform 0.2s ease;
+}
+.t-faq-list details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+.t-faq-list details p { margin: -4px 0 18px; color: var(--ink-dim); font-size: 14.5px; line-height: 1.65; max-width: 780px; }
