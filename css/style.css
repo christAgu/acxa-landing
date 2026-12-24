@@ -169,6 +169,14 @@ body {
 }
 .hero-copy h1 span { display: block; }
 
+/* Accueil : titre et sous-titre en blanc pur */
+.home .hero-copy h1 {
+  color: #ffffff;
+  background: none;
+  -webkit-text-fill-color: #ffffff;
+}
+.home .hero-sub { color: #ffffff; }
+
 @keyframes title-breathe {
   0%, 100% {
     filter: drop-shadow(0 0 6px rgba(150, 185, 255, 0.18))
